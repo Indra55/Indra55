@@ -21,4 +21,5 @@ i run arch on my main machine, niri/hyprland as my compositor.
 **work experience**
 
 digikendr - sde (ai) intern
-sole full-stack engineer on a pre-launch marketing saas, building the next.js + fastapi + supabase + redis stack and shipping ai-driven marketing features end to end.
+full-stack intern on a pre-launch marketing saas, building the next.js + fastapi + supabase + redis stack and shipping ai-driven marketing features end to end.
+![Profile Views](https://komarev.com/ghpvc/?username=indra55&label=PROFILE+VIEWS&color=blueviolet&style=flat-square)
