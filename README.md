@@ -12,7 +12,7 @@ stack: rust · c++ · go · python · typescript · redis · postgresql · docke
 
 i'm a final year IT engineering student who spends most of his free time in the terminal, building things that live close to the metal. distributed systems, low-latency backends, and agentic ai are where i actually want to be - everything else is just practice for that.
 
-open source is where i learn fastest. bezel started as a fix for my own trackpad and turned into a rust daemon with 130+ stars and an actual community around it. i'd rather ship something small and real than talk about something big and theoretical.
+open source is where i learn fastest. bezel started as a fix for my own trackpad and turned into a rust daemon with 180+ stars and an actual community around it. i'd rather ship something small and real than talk about something big and theoretical.
 
 right now i split my time between backend infra at work and side projects that push me somewhere new - federated learning, multi-agent workflows, systems-level linux stuff.
 
